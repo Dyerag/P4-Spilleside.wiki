@@ -1,7 +1,13 @@
 # Plan
 
 ## Funktioner
-Projektet involvere et program der består af en Single-Page Application(SPA), hvorpå en bruger kan logge ind eller oprette sig. Derefter vil der være et bibliotek, ligesom på Y8 eller Friv, med simple spil. et spille kan vælges, hvorpå man "går til en ny side" (teknisk set bliver den nuværende side omskrevet med nye komponenter, men det er simplere og mere forståeligt at sige det er en ny side) og kan spille det valgte spil. Den score man får 
+Projektet involvere tre programmer: Single-Page Application(SPA), en API, og en Database). På SPA'en kan en bruger logge ind eller oprette sig, og man skal være logget ind, og ha' en gyldig token for at bruge siden.  
+Når det er gjort, vil der være et bibliotek, ligesom på Y8 eller Friv, med simple spil. et spil kan vælges, hvorpå siden skiftes til en side med spillet indlejret, og det valgte spil kan spilles. Den score man får gemmes på databasen, og et scoreboard over de bedste scores og brugerne der opnåede dem kan ses. en board over egne scores kan også ses, med den bedste først, og en liste af alle andre scores fra senest til ældst.
+
+API skal både gemme nyoprettede brugere i databasen, og godkende et login forsøg. Den skal også skabe jwt tokens til hver bruger.  
+Udover det skal scores og den bruger der opnåede dem gemmes på databasen. De bedste scores og/eller en brugers egen scores kan hentes fra databasen.
+
+Databasen holder på brugere, deres token, og alle scores de har fået. Datoen på hvornår en score var gemt bliver givet af databasen, så at en brugers scores med garanti, kan sorteres fra senest til ældst
 
 ## Rollefordeling
 SPA: Azad, Dylan  
