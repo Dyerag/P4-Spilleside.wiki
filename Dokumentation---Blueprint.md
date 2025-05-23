@@ -1,1 +1,5 @@
-pingas
+# Plan
+
+## Rollefordeling
+SPA:
+Database:
