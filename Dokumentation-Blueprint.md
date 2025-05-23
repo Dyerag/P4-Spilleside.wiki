@@ -1,5 +1,8 @@
 # Plan
 
+## Funktioner
+Projektet involvere et program der består af en Single-Page Application(SPA), hvorpå en bruger kan logge ind eller oprette sig. Derefter vil der være et bibliotek, ligesom på Y8 eller Friv, med simple spil. et spille kan vælges, hvorpå man "går til en ny side" (teknisk set bliver den nuværende side omskrevet med nye komponenter, men det er simplere og mere forståeligt at sige det er en ny side) og kan spille det valgte spil. Den score man får 
+
 ## Rollefordeling
 SPA: Azad, Dylan  
 Database: Jakob  
