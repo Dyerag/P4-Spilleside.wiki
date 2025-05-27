@@ -31,3 +31,16 @@ Jakob skal også tilføje en sikkerhed i form af en Identity context til API'en,
 
 Spil:  
 Dylans job er at bygge de simple spil, der skal lægges på siden. Han skal også design(stjæle) grafikken til dem.
+
+## Teknologier
+
+* Angular
+
+Angular bruges til at lave siden.
+
+* SQL Server
+
+Databasen vil blive lavet med SQL Server.
+
+*EF Core
+Entity Framework Core, og C# for den sags skyld, bruges til at lave alle de API'er der kommer til at være ansvarlige for bruger.
