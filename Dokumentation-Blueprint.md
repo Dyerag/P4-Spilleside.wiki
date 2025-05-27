@@ -36,11 +36,12 @@ Dylans job er at bygge de simple spil, der skal lægges på siden. Han skal ogs�
 
 * Angular
 
-Angular bruges til at lave siden.
+Angular bruges til at lave hjemmesiden der har.
 
 * SQL Server
 
-Databasen vil blive lavet med SQL Server.
+Databasen holder på brugere og deres score, vil blive lavet med SQL Server.
 
-*EF Core
-Entity Framework Core, og C# for den sags skyld, bruges til at lave alle de API'er der kommer til at være ansvarlige for bruger.
+* EF Core
+
+Entity Framework Core, og C# for den sags skyld, bruges til at skabe API'erne der lader spillesiden kommunikere med databasen, og kører processer der ikke er tilegnet siden og databasen. Om det så omhandler at godkende login forsøg, hente de bedste scores til et spil, eller gemme en spillers nye score.
