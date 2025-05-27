@@ -36,12 +36,20 @@ Dylans job er at bygge de simple spil, der skal lægges på siden. Han skal ogs�
 
 * Angular
 
-Angular bruges til at lave hjemmesiden der har.
+Angular bruges til at lave hjemmesiden der har spillene og viser de scores brugere har fået.
 
 * SQL Server
 
-Databasen holder på brugere og deres score, vil blive lavet med SQL Server.
+Databasen der holder på brugere og deres score, vil blive lavet med SQL Server.
 
 * EF Core
 
-Entity Framework Core, og C# for den sags skyld, bruges til at skabe API'erne der lader spillesiden kommunikere med databasen, og kører processer der ikke er tilegnet siden og databasen. Om det så omhandler at godkende login forsøg, hente de bedste scores til et spil, eller gemme en spillers nye score.
+Entity Framework Core, og C# for den sags skyld, bruges til at skabe API'erne der lader spillesiden kommunikere med databasen, og kører processer der ikke er tilegnet siden eller databasen.
+
+* JWT
+
+Jason Web Token er vores valg af sikkerhed. Den lader systemet godkende at klienten er, hvem de siger de er.
+
+* Unity
+
+Unity bruges til at skabe de simple spil, som skal lægges på siden. Den skal umiddelbart kunne konvertere spillene til webGL, som kan ses som spilcode i html format.
