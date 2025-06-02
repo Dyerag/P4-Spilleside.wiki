@@ -77,3 +77,8 @@ VS Code bruges som IDE til Angular, hvor siden laves.
 ![4 spil](https://github.com/user-attachments/assets/e3c4e99f-4959-4770-97ad-341f7083d8d0)
 
 ![5 score](https://github.com/user-attachments/assets/4d7d8724-a3f6-4f9f-95eb-e0b528e0dd83)
+
+## flowdiagram
+
+![Blank diagram](https://github.com/user-attachments/assets/d5936d22-a554-468d-9184-f74f865c1846)
+
