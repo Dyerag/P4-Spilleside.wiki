@@ -68,4 +68,12 @@ VS Code bruges som IDE til Angular, hvor siden laves.
 
 ## wireframe
 
+![1 login](https://github.com/user-attachments/assets/6d03cbf7-22d4-4802-bb1c-b33e1397b986)
 
+![2 opret](https://github.com/user-attachments/assets/3b710b7e-805a-43aa-a8c9-c2c7ea8f1457)
+
+![3 spille side](https://github.com/user-attachments/assets/9dba1bcd-cb19-4a74-8b1d-7067167abaf8)
+
+![4 spil](https://github.com/user-attachments/assets/e3c4e99f-4959-4770-97ad-341f7083d8d0)
+
+![5 score](https://github.com/user-attachments/assets/4d7d8724-a3f6-4f9f-95eb-e0b528e0dd83)
