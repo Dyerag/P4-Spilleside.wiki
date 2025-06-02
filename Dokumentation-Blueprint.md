@@ -52,4 +52,12 @@ Jason Web Token er vores valg af sikkerhed. Den lader systemet godkende at klien
 
 * Unity
 
-Unity bruges til at skabe de simple spil, som skal lægges på siden. Den skal umiddelbart kunne konvertere spillene til webGL, som kan ses som spilcode i html format.
+Unity bruges til at skabe de simple spil, som skal lægges på siden. Den kan åbenbart konvertere spillene til webGL, som kan ses som spilcode i html format.
+
+* Visual Studio
+
+VS Bruges som IDE til .NET, hvor EF Core køres og laver databasen. Den vil også bruges sammen med Unity for at kode objekterne.
+
+* Visual Studio Code
+
+VS Code bruges som IDE til Angular, hvor siden laves
