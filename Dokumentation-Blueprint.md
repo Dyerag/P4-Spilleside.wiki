@@ -68,15 +68,11 @@ VS Code bruges som IDE til Angular, hvor siden laves.
 
 ## Wireframe
 
-![1 login](https://github.com/user-attachments/assets/6d03cbf7-22d4-4802-bb1c-b33e1397b986)
-
-![2 opret](https://github.com/user-attachments/assets/3b710b7e-805a-43aa-a8c9-c2c7ea8f1457)
-
-![3 spille side](https://github.com/user-attachments/assets/9dba1bcd-cb19-4a74-8b1d-7067167abaf8)
-
-![4 spil](https://github.com/user-attachments/assets/e3c4e99f-4959-4770-97ad-341f7083d8d0)
-
-![5 score](https://github.com/user-attachments/assets/4d7d8724-a3f6-4f9f-95eb-e0b528e0dd83)
+![login 1](https://github.com/user-attachments/assets/5439df4c-b23f-4514-9c2f-5e8eed3f03aa)
+![opret 2](https://github.com/user-attachments/assets/af935d69-c0d2-49e9-99bc-aa24cf963240)
+![spille side 3](https://github.com/user-attachments/assets/d7a8f241-3ea4-4506-8617-017404462e7d)
+![spil 4](https://github.com/user-attachments/assets/a78b0318-f1b6-4d34-ab50-2fa721d29487)
+![score 5](https://github.com/user-attachments/assets/cff76787-276a-496c-9f28-85ed0bdef701)
 
 ## Flowdiagram
 
