@@ -62,11 +62,11 @@ VS Bruges som IDE til .NET, hvor EF Core k√∏res og laver databasen. Den vil ogs√
 
 VS Code bruges som IDE til Angular, hvor siden laves.
 
-## database
+## Database Diagram
 
 ![db](https://github.com/user-attachments/assets/dca8be7b-bef1-49be-b53c-e91d49e19a56)
 
-## wireframe
+## Wireframe
 
 ![1 login](https://github.com/user-attachments/assets/6d03cbf7-22d4-4802-bb1c-b33e1397b986)
 
@@ -78,7 +78,7 @@ VS Code bruges som IDE til Angular, hvor siden laves.
 
 ![5 score](https://github.com/user-attachments/assets/4d7d8724-a3f6-4f9f-95eb-e0b528e0dd83)
 
-## flowdiagram
+## Flowdiagram
 
 ![Blank diagram](https://github.com/user-attachments/assets/d5936d22-a554-468d-9184-f74f865c1846)
 
