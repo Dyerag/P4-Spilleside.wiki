@@ -80,5 +80,5 @@ VS Code bruges som IDE til Angular, hvor siden laves.
 
 ## Flowdiagram
 
-![Blank diagram](https://github.com/user-attachments/assets/d5936d22-a554-468d-9184-f74f865c1846)
+![Blank diagram 3](https://github.com/user-attachments/assets/3f18e224-d327-4ae2-993c-f2798d19838e)
 
