@@ -1,5 +1,25 @@
 # Plan
 
+```mermaid
+gantt
+
+title Tidsplan
+dateformat dd-mm-yy
+axisformat %a %d-%m-%y
+tickInterval 1week
+excludes weekends 06-04-25
+weekday monday
+
+section ekskludering
+Summer Ferie: 07-07-25, 15d
+
+section Analyse
+Tidsplan: 06-03-2025, 1d
+afgrænsning: 06-03-2025, 1d
+
+
+```
+
 ## Funktioner
 Projektet involvere tre programmer: Single-Page Application(SPA), en API, og en Database). På SPA'en kan en bruger logge ind eller oprette sig, og man skal være logget ind, og ha' en gyldig token for at bruge siden.  
 Når det er gjort, vil der være et bibliotek, ligesom på Y8 eller Friv, med simple spil. et spil kan vælges, hvorpå siden skiftes til en side med spillet indlejret, og det valgte spil kan spilles. Den score man får gemmes på databasen, og et scoreboard over de bedste scores og brugerne der opnåede dem kan ses. en board over egne scores kan også ses, med den bedste først, og en liste af alle andre scores fra senest til ældst.
@@ -78,3 +98,4 @@ VS Code bruges som IDE til Angular, hvor siden laves.
 
 ![Blank diagram 3](https://github.com/user-attachments/assets/3f18e224-d327-4ae2-993c-f2798d19838e)
 
+# Tidsplan
