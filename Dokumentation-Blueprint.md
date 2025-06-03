@@ -17,6 +17,9 @@ section Analyse
 Tidsplan: 06-03-2025, 1d
 afgrænsning: 06-03-2025, 1d
 
+section implementering - Database/API
+Database: 05-26-25,  12d
+API: 
 
 ```
 
