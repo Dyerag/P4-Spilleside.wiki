@@ -5,4 +5,4 @@ vi er begyndt på at lave analyse i wiki på github med dokumentation og logbog 
 vi har lavet database, wireframe og flowdiagram til vores projekt og torsdag og fredag havde vi fridag
 
 ## 02/06 - 06/06, Uge 3
-torsdag og fredag havde vi fridag
+vi gik igang med at lave tidsplan og afgrænsning og onsdag, torsdag og fredag havde vi fridag
