@@ -7,19 +7,41 @@ title Tidsplan
 dateformat dd-mm-yy
 axisformat %a %d-%m-%y
 tickInterval 1week
-excludes weekends 06-04-25
+excludes weekends
 weekday monday
-
-section ekskludering
-Summer Ferie: 07-07-25, 15d
 
 section Analyse
 Tidsplan: 06-03-2025, 1d
 afgrænsning: 06-03-2025, 1d
 
-section implementering - Database/API
+section Implementering - Database/API
 Database: 05-26-25,  12d
-API: 
+JWT: 06-03-25, 6d
+API: 3d
+
+section Implementering - Spilside
+Side: 06-10-25, 15d
+JWT: 4d
+
+section Implementering - spil
+Grafik: 06-10-25, 3d
+1st Spil: 6d
+1st spil integration: 7d
+
+section program Test kørsel
+Med 1 spil: 3d
+
+section ekskludering
+Summer Ferie: 07-07-25, 15d
+
+section Implementering - Efter ferie - Spilside
+JWT: 07-28-25, 5d
+
+section Implementering - efter ferie - spil
+Andet Spil: 07-28-25, 7d
+Andet spil integration: 6d
+Tredje Spil: 7d
+Tredje spil integration: 7d
 
 ```
 
