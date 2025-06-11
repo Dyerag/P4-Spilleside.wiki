@@ -1,5 +1,3 @@
-# Plan
-
 # Tidsplan
 
 ```mermaid
@@ -46,6 +44,8 @@ Tredje Spil: 7d
 Tredje spil integration: 7d
 
 ```
+
+# Plan
 
 ## Funktioner
 Projektet involvere tre programmer: Single-Page Application(SPA), en API, og en Database). På SPA'en kan en bruger logge ind eller oprette sig, og man skal være logget ind, og ha' en gyldig token for at bruge siden.  
