@@ -1,5 +1,7 @@
 # Plan
 
+# Tidsplan
+
 ```mermaid
 gantt
 
@@ -122,5 +124,3 @@ VS Code bruges som IDE til Angular, hvor siden laves.
 ## Flowdiagram
 
 ![Blank diagram 3](https://github.com/user-attachments/assets/3f18e224-d327-4ae2-993c-f2798d19838e)
-
-# Tidsplan
