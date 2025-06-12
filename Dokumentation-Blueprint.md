@@ -133,4 +133,4 @@ VS Code bruges som IDE til Angular, hvor siden laves.
 
 Vis det kan nås, vil der være tre spil på siden, men til at starte med vil der kun laves ét. Det er for at sørge for siden kan nå at laves, og vise funktionalitet. Grafikken til de to andre sider vil derfor ikke laves til de to andre, indtil at den først er færdig.  
 Det første Spil vil være Flappy Bird, og dens grafik kan findes [her](), og videoen der bruges til at lave den er [her](https://www.youtube.com/watch?v=XtQMytORBmM).  
-Det næste spil er Snake. her er [grafik]() og [videoer](https://www.youtube.com/playlist?list=PLzDRvYVwl53ucaUs0YGfyyKXdgqh5OtiK)
+Det næste spil er Blockade (snake). her er [grafik]() og [video](https://www.youtube.com/watch?v=U8gUnpeaMbQ)
