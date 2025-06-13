@@ -133,5 +133,5 @@ VS Code bruges som IDE til Angular, hvor siden laves.
 
 Vis det kan nås, vil der være tre spil på siden, men til at starte med vil der kun laves ét. Det er for at sørge for siden kan nå at laves, og vise funktionalitet. Grafikken til de to andre sider vil derfor ikke laves til de to andre, indtil at den først er færdig.  
 Det første Spil vil være Flappy Bird, og grafikken kan findes [her](https://github.com/Dyerag/P4-Spilleside/tree/main/Grafik/Flappy%20bird), og videoen der bruges til at lave den er [her](https://www.youtube.com/watch?v=XtQMytORBmM).  
-Det næste spil er Blockade (snake). her er [grafik](https://github.com/Dyerag/P4-Spilleside/tree/main/Grafik/Blockade) og [video](https://www.youtube.com/watch?v=U8gUnpeaMbQ)  .
+Det næste spil er Blockade (snake). her er [grafik](https://github.com/Dyerag/P4-Spilleside/tree/main/Grafik/Blockade) og [video](https://www.youtube.com/watch?v=U8gUnpeaMbQ).  
 Det Sidste spil er Tetris. [Video](https://www.youtube.com/watch?v=ODLzYI4d-J8) og [Grafik](https://github.com/Dyerag/P4-Spilleside/tree/93f1829f49c5af2c36936b70e2d7a8e2a52a40d7/Grafik/Tetris).
