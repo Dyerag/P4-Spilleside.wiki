@@ -56,6 +56,9 @@ Udover det skal scores og den bruger der opnåede dem gemmes på databasen. De b
 
 Databasen holder på brugere, deres token, og alle scores de har fået. Datoen på hvornår en score var gemt bliver givet af databasen, så at en brugers scores med garanti, kan sorteres fra senest til ældst
 
+## Afgrænsning
+Som minimum skal projektet kunne 
+
 ## Rollefordeling
 SPA: Azad, Dylan  
 Database: Jakob  
