@@ -54,10 +54,11 @@ Når det er gjort, vil der være et bibliotek, ligesom på Y8 eller Friv, med si
 API skal både gemme nyoprettede brugere i databasen, og godkende et login forsøg. Den skal også skabe jwt tokens til hver bruger.  
 Udover det skal scores og den bruger der opnåede dem gemmes på databasen. De bedste scores og/eller en brugers egen scores kan hentes fra databasen.
 
-Databasen holder på brugere, deres token, og alle scores de har fået. Datoen på hvornår en score var gemt bliver givet af databasen, så at en brugers scores med garanti, kan sorteres fra senest til ældst
+Databasen holder på brugere, deres token, og alle scores de har fået. Datoen på hvornår en score var gemt bliver givet af databasen, så at en brugers scores med garanti kan sorteres fra senest til ældst.
 
 ## Afgrænsning
-Som minimum skal projektet kunne 
+Som minimum skal projektet ha' database der holder på alle brugerne og deres score.  
+En API til at kommunikere med databasen. API'en skal kunne oprette nye brugere, samt verificere login forsøg. Give tokens til Godkendte forsøg. En hver score til en given bruger skal også gemmes, og API'en er også ansvarlig for både det. 
 
 ## Rollefordeling
 SPA: Azad, Dylan  
