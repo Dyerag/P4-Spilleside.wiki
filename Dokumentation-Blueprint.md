@@ -58,7 +58,9 @@ Databasen holder på brugere, deres token, og alle scores de har fået. Datoen p
 
 ## Afgrænsning
 Som minimum skal projektet ha' database der holder på alle brugerne og deres score.  
-En API til at kommunikere med databasen. API'en skal kunne oprette nye brugere, samt verificere login forsøg. Give tokens til Godkendte forsøg. En hver score til en given bruger skal også gemmes, og API'en er også ansvarlig for både det. 
+En API til at kommunikere med databasen. API'en skal kunne gøre alle login/bruger operationer, og alle score operationer.  
+Siden skal kunne oprette/login som bruger. Man skal også kunne vælge et spil og spille det, samt se de bedste eller alle sine egne scores.  
+Mindst ét spil skal færdiggøres og lægges på siden.
 
 ## Rollefordeling
 SPA: Azad, Dylan  
